@@ -30,3 +30,5 @@ MergeDelta runs in this repository's own GitHub Actions in local-build mode. On 
 the pull request and its merge base, serves both builds, and compares them across seven areas: performance,
 plus beta checks for accessibility, security, SEO, links, bundle size and translations. The results appear as
 one comment on the pull request.
+
+<!-- Temporary MergeDelta v1.12.0 scan verification -->
